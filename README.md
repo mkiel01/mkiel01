@@ -50,10 +50,10 @@ Outside work, I build self-hosted projects to keep learning by doing: deployment
 <table>
   <tr>
     <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=mkiel01&show_icons=true&theme=transparent&hide_rank=true&include_all_commits=true" height="200" alt="GitHub stats" />
+      <img src="https://github-stats-extended.vercel.app/api?username=mkiel01&show_icons=true&theme=transparent&hide_rank=true&include_all_commits=true" height="200" alt="GitHub stats" />
     </td>
     <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkiel01&langs_count=8&layout=compact&theme=transparent&exclude_repo=Ocular_Disease_Recognition,Twitter_Sentiment_Analysis" height="200" alt="Top languages" />
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mkiel01&langs_count=8&layout=compact&theme=transparent&exclude_repo=Ocular_Disease_Recognition,Twitter_Sentiment_Analysis" height="200" alt="Top languages" />
     </td>
   </tr>
 </table>
