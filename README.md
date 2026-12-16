@@ -13,9 +13,9 @@ Outside work, I build self-hosted projects to keep learning by doing: deployment
 <img align="right" alt="" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="420" />
 
 <ul>
-  <li>☁️ <b>Comarch (DevOps Engineer)</b> — internal CI/CD platform work, infrastructure automation, Kubernetes operations, observability, and security-focused operations in enterprise environments.</li>
-  <li>🍳 <b>Get Cookin’</b> — self-hosted recipe and inventory platform running across two machines and two Kubernetes clusters, with Helm-based deployment, monitoring, and logging. Public infra slice: <a href="https://github.com/mkiel01/get_cookin_public"><code>get_cookin_public</code></a> (application source stays private).</li>
-  <li>📋 <b>ClickUp time-tracking pipeline</b> — Python pipeline into PostgreSQL with reporting and Dockerized runtime: <a href="https://github.com/mkiel01/ClickUp-Time-Tracking-Pipeline"><code>ClickUp-Time-Tracking-Pipeline</code></a>.</li>
+  <li>☁️ <b>Comarch (DevOps Engineer)</b> — GCP Landing Zone, GitLab CI/CD for project provisioning, internal self-hosted CI/CD on OpenStack, Kubernetes operations, observability, and security operations.</li>
+  <li>🍳 <b>Get Cookin’</b> — self-hosted recipe and inventory platform (web and iOS), with the app and observability stack split across two Kubernetes clusters. Public infra slice: <a href="https://github.com/mkiel01/get_cookin_public"><code>get_cookin_public</code></a> · <a href="https://getcookin.online/">getcookin.online</a> (application source stays private).</li>
+  <li>📋 <b>Dobettertodo</b> — self-hosted time-tracking app (web and iOS), monthly Excel hour reports, Docker Compose and PostgreSQL behind a Cloudflare tunnel: <a href="https://dobettertodo.com/about">dobettertodo.com/about</a>.</li>
 </ul>
 
 <br/>
