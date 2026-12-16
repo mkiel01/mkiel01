@@ -2,13 +2,13 @@
 
 I’m Michał — a **DevOps Engineer** who enjoys building real systems, not just slides.
 
-At work, I mainly focus on **GCP** — Landing Zone, project provisioning, and platform work — with **IaC** (**Terraform**, **OpenTofu**, **Ansible**), and **OpenStack** where the job needs it.  
+At work, I mainly focus on **GCP** — Landing Zone, project provisioning, and platform work — with **IaC** (**Terraform**, **OpenTofu**, **Ansible**), and **OpenStack** where the job needs it.
+
 Outside work, I build self-hosted projects to keep learning by doing: deployment, observability, reliability, and end-to-end operations.
 
 **Master’s degree in Computer Science** and **Engineering degree in Mechatronic Engineering**, **AGH University of Science and Technology**.
 
 <br/>
-
 <h2>What I’m building</h2>
 <img align="right" alt="" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="420" />
 
@@ -31,7 +31,6 @@ Outside work, I build self-hosted projects to keep learning by doing: deployment
 </a>
 
 <br clear="all"/>
-<br/>
 
 ## GitHub stats
 
