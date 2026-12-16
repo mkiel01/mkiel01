@@ -2,7 +2,7 @@
 
 I’m Michał — a **DevOps Engineer** who enjoys building real systems, not just slides.
 
-At work, I focus on platform engineering around **Kubernetes**, **IaC** (**Terraform**, **OpenTofu**, **Ansible**), and cloud environments (**GCP**, **OpenStack**).  
+At work, I mainly focus on **GCP** — Landing Zone, project provisioning, and platform work — with **IaC** (**Terraform**, **OpenTofu**, **Ansible**), and **OpenStack** where the job needs it.  
 Outside work, I build self-hosted projects to keep learning by doing: deployment, observability, reliability, and end-to-end operations.
 
 **Master’s degree in Computer Science** and **Engineering degree in Mechatronic Engineering**, **AGH University of Science and Technology**.
@@ -14,23 +14,11 @@ Outside work, I build self-hosted projects to keep learning by doing: deployment
 
 <ul>
   <li>☁️ <b>Comarch (DevOps Engineer)</b> — GCP Landing Zone, GitLab CI/CD for project provisioning, internal self-hosted CI/CD on OpenStack, Kubernetes operations, observability, and security operations.</li>
-  <li>🍳 <b>Get Cookin’</b> — self-hosted recipe and inventory platform (web and iOS), with the app and observability stack split across two Kubernetes clusters. Public infra slice: <a href="https://github.com/mkiel01/get_cookin_public"><code>get_cookin_public</code></a> · <a href="https://getcookin.online/">getcookin.online</a> (application source stays private).</li>
+  <li>🍳 <b>Get Cookin’</b> — self-hosted recipe and inventory platform (web and iOS), with the app and observability stack split across two Kubernetes clusters. Public infra slice: <a href="https://github.com/mkiel01/get_cookin_public"><code>get_cookin_public</code></a>.</li>
   <li>📋 <b>Dobettertodo</b> — self-hosted time-tracking app (web and iOS), monthly Excel hour reports, Docker Compose and PostgreSQL behind a Cloudflare tunnel: <a href="https://dobettertodo.com/about">dobettertodo.com/about</a>.</li>
 </ul>
 
 <br/>
-
-**Core stack:** Kubernetes, Terraform, OpenTofu, Ansible, Docker, GCP, OpenStack, PostgreSQL, Prometheus, Grafana, Fluentd, Elasticsearch, Kibana, Zabbix.
-
-<br/>
-
-### Links
-
-<a href="https://leetcode.com/mkiel01/">
-  <img align="left" alt="LeetCode" width="40" src="https://raw.githubusercontent.com/mkiel01/mkiel01/main/icons/leetcode.png" />
-</a>
-
-<br clear="all"/>
 
 ### How to reach me
 
@@ -47,13 +35,7 @@ Outside work, I build self-hosted projects to keep learning by doing: deployment
 
 ## GitHub stats
 
-<table>
-  <tr>
-    <td valign="top">
-      <img src="https://github-stats-extended.vercel.app/api?username=mkiel01&show_icons=true&theme=transparent&hide_rank=true&include_all_commits=true" height="200" alt="GitHub stats" />
-    </td>
-    <td valign="top">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mkiel01&langs_count=8&layout=compact&theme=transparent&exclude_repo=Ocular_Disease_Recognition,Twitter_Sentiment_Analysis" height="200" alt="Top languages" />
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://github-stats-extended.vercel.app/api?username=mkiel01&show_icons=true&theme=tokyonight&hide_rank=true&include_all_commits=true" height="170" alt="GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=mkiel01&theme=tokyonight" height="170" alt="GitHub streak" />
+</p>
